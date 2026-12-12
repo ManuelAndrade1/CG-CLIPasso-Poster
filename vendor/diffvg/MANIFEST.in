@@ -1,0 +1,3 @@
+include CMakeLists.txt LICENSE
+include *.cpp *.h
+recursive-include thrust *.h *.inl *.hpp

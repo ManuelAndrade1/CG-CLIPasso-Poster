@@ -1,0 +1,9 @@
+{
+  "variant": "baseline",
+  "initialization": "walk",
+  "width_mode": "fixed",
+  "seed": 0,
+  "signature": "5ff1a7b102e6a2ea0adc76b4e80279e5a49ac986e87f744ce0ff41cd0e4607a3",
+  "anchors_sha256": "fffd26d67d85c595fa99b31c4064a9c14ca8bd3fdf917352177c0d80f5f9354f",
+  "initial_points_sha256": "c2991df96aa3dd11fb37abaef4a82ca57a7cc9a85090c2ec0b9cd443005c5f98"
+}

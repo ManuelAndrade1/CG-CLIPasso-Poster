@@ -1,0 +1,19 @@
+imagen,trazos,metodo,semilla,pasos_exportados,checkpoint_paso,nota
+camel,8,base,0,1000,1000,
+camel,8,xdog,0,300,300,
+camel,8,mapa_textual,0,300,300,
+camel,16,base,0,1000,,Se guardó un checkpoint posterior en la corrida original; los SVG exactos a 300 y 1000 sí están incluidos.
+camel,16,xdog,0,300,300,
+camel,16,mapa_textual,0,300,300,
+flamingo,8,base,0,1000,1000,
+flamingo,8,xdog,0,300,300,
+flamingo,8,mapa_textual,0,300,300,
+flamingo,16,base,0,1000,,Se guardó un checkpoint posterior en la corrida original; los SVG exactos a 300 y 1000 sí están incluidos.
+flamingo,16,xdog,0,300,300,
+flamingo,16,mapa_textual,0,300,300,
+face,8,base,0,1000,1000,
+face,8,xdog,0,300,300,
+face,8,mapa_textual,0,300,300,
+face,16,base,0,1000,1000,
+face,16,xdog,0,300,300,
+face,16,mapa_textual,0,300,300,

@@ -1,0 +1,9 @@
+{
+  "variant": "init_text_direct_walk",
+  "initialization": "init_text_direct_walk",
+  "width_mode": "fixed",
+  "seed": 0,
+  "signature": "54e0cde3a270e6a747de4f0df13fccc8d6315ddc770c80ca0fff450c00ea3108",
+  "anchors_sha256": "d13cce4898dde9def2682fa5d99b04f9e2d8dc22082bd9e109232cdb66e1b1bd",
+  "initial_points_sha256": "b8fc37e452f33395573abdb4d21d4b78b1e7f22c92d6d17742bd646561b0331e"
+}

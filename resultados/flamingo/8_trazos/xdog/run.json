@@ -1,0 +1,9 @@
+{
+  "variant": "init_xdog_trace",
+  "initialization": "xdog_trace",
+  "width_mode": "fixed",
+  "seed": 0,
+  "signature": "f0a3177b5acc9528802c789e10b64aa02ac3438f9dcc2929f3f3a94560ae0bef",
+  "anchors_sha256": "1051d5bd4bfb4bbbb44c2528da7de0fdd01662e4bcc8569e2f9c96e0952b98bb",
+  "initial_points_sha256": "16e5c6d5dddef2a54464ae67e08fb475a46d21ac93df3ed2f172bf1b103b2fde"
+}

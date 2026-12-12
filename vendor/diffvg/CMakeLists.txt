@@ -1,0 +1,13 @@
+# CPU-only packaging of upstream diffvg; renderer sources are unchanged.
+cmake_minimum_required(VERSION 3.18)
+project(diffvg_cpu LANGUAGES CXX)
+set(PYBIND11_FINDPYTHON ON)
+find_package(Python COMPONENTS Interpreter Development.Module REQUIRED)
+find_package(pybind11 CONFIG REQUIRED)
+find_package(Threads REQUIRED)
+pybind11_add_module(diffvg NO_EXTRAS atomic.cpp color.cpp diffvg.cpp parallel.cpp scene.cpp shape.cpp)
+target_compile_features(diffvg PRIVATE cxx_std_14)
+target_include_directories(diffvg PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
+target_compile_definitions(diffvg PRIVATE THRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_CPP)
+target_link_libraries(diffvg PRIVATE Threads::Threads)
+target_compile_options(diffvg PRIVATE -O3 -Wall -Wno-unknown-pragmas -UNDEBUG)

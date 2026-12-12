@@ -1,0 +1,31 @@
+{
+  "image": "camel",
+  "config": {
+    "strokes": 16,
+    "size": 224,
+    "initial_width": 1.5,
+    "points_lr": 1.0,
+    "random_walk_radius": 0.05,
+    "softmax_temperature": 0.3,
+    "clip_layer_weights": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "clip_fc_weight": 0.1,
+    "augmentations": 4,
+    "eval_interval": 25,
+    "checkpoint_interval": 50,
+    "preset": "pilot",
+    "steps": 300,
+    "seeds": [
+      0
+    ],
+    "images": [
+      "imagenes/camel.png"
+    ]
+  },
+  "source_sha256": "6ebe9e37bfba2044dbbf01e60576105bd1d9002cff63876b4775766a9845693b"
+}

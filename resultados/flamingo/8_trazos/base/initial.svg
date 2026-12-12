@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="224" height="224">
+  <defs/>
+  <g>
+    <path d="M 141.0 81.0 C 144.85752868652344 83.88909149169922 143.96792602539062 81.18895721435547 144.09420776367188 80.12422180175781" stroke-width="3.0" fill="none" stroke="rgb(0, 0, 0)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 86.0 90.0 C 89.17854309082031 87.79710388183594 88.91642761230469 88.7309799194336 93.48729705810547 88.78347778320312" stroke-width="3.0" fill="none" stroke="rgb(0, 0, 0)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 123.0 84.0 C 120.55658721923828 86.86500549316406 121.88231658935547 84.0706787109375 126.47147369384766 89.47787475585938" stroke-width="3.0" fill="none" stroke="rgb(0, 0, 0)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 125.0 81.0 C 128.47442626953125 85.50425720214844 126.34808349609375 88.07837677001953 130.81507873535156 90.13899230957031" stroke-width="3.0" fill="none" stroke="rgb(0, 0, 0)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 67.0 75.0 C 66.68799591064453 70.5278549194336 65.95072174072266 71.76979064941406 70.57644653320312 76.99578094482422" stroke-width="3.0" fill="none" stroke="rgb(0, 0, 0)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 139.0 86.0 C 138.7425079345703 90.09146881103516 136.06002807617188 93.50778198242188 136.60545349121094 88.06504821777344" stroke-width="3.0" fill="none" stroke="rgb(0, 0, 0)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 155.0 75.0 C 157.460693359375 73.8668212890625 161.0989532470703 75.75013732910156 155.51174926757812 75.67821502685547" stroke-width="3.0" fill="none" stroke="rgb(0, 0, 0)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 151.0 111.0 C 155.11715698242188 108.13180541992188 153.15943908691406 112.28108215332031 149.6993865966797 113.03720092773438" stroke-width="3.0" fill="none" stroke="rgb(0, 0, 0)" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

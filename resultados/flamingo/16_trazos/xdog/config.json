@@ -1,0 +1,31 @@
+{
+  "image": "flamingo",
+  "config": {
+    "strokes": 16,
+    "size": 224,
+    "initial_width": 1.5,
+    "points_lr": 1.0,
+    "random_walk_radius": 0.05,
+    "softmax_temperature": 0.3,
+    "clip_layer_weights": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "clip_fc_weight": 0.1,
+    "augmentations": 4,
+    "eval_interval": 25,
+    "checkpoint_interval": 50,
+    "preset": "pilot",
+    "steps": 300,
+    "seeds": [
+      0
+    ],
+    "images": [
+      "imagenes/flamingo.png"
+    ]
+  },
+  "source_sha256": "f95451f011e5db54f6f5dfc22aabd3a5708e6575e5b0081ac37a7206141dd820"
+}

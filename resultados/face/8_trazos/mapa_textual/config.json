@@ -1,0 +1,31 @@
+{
+  "image": "face",
+  "config": {
+    "strokes": 8,
+    "size": 224,
+    "initial_width": 1.5,
+    "points_lr": 1.0,
+    "random_walk_radius": 0.05,
+    "softmax_temperature": 0.3,
+    "clip_layer_weights": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "clip_fc_weight": 0.1,
+    "augmentations": 4,
+    "eval_interval": 50,
+    "checkpoint_interval": 50,
+    "preset": "full",
+    "steps": 300,
+    "seeds": [
+      0
+    ],
+    "images": [
+      "imagenes/face.png"
+    ]
+  },
+  "source_sha256": "d5cd6d3b92ff54d2bd528bb99931176b4507543f059a6c4b8b9fb43d62d0103c"
+}
